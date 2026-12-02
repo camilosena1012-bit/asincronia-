@@ -61,11 +61,11 @@ const compararPalabrasClave = async (palabra1, palabra2) => {
   console.log(`"${palabra2}": ${total2} resultados.`);
 
   if (total1 > total2) {
-    console.log(`🏆 "${palabra1}" tiene más cobertura mediática (+${total1 - total2} noticias).`);
+    console.log(`"${palabra1}" tiene más cobertura mediática (+${total1 - total2} noticias).`);
   } else if (total2 > total1) {
-    console.log(`🏆 "${palabra2}" tiene más cobertura mediática (+${total2 - total1} noticias).`);
+    console.log(`"${palabra2}" tiene más cobertura mediática (+${total2 - total1} noticias).`);
   } else {
-    console.log('🤝 Ambas palabras clave tienen exactamente la misma cantidad de resultados.');
+    console.log('Ambas palabras clave tienen exactamente la misma cantidad de resultados.');
   }
 };
 
